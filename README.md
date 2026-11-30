@@ -18,19 +18,30 @@ flowchart TD
 - The display shows counts, percentages, and the overall total.
 - The firmware defines an activation step and a separate reset state for the demonstration.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| Arduino Uno | Tally controller | Visible on the photographed prototype |
+| Four touch sensor modules | Candidate inputs | Visible on the photographed prototype. Exact module model is unmarked. |
+| 20 × 4 I2C character LCD | Displays counts and percentages | Address 0x27 in the sketch |
+| Activation button | Enables tallying | Digital input with internal pull-up |
+| Selector switch | Reset input | Digital input with internal pull-up |
+| Buzzer and status LED | Local feedback | Separate digital outputs |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
 | --- | --- | --- | --- |
-| Arduino (board unspecified) | Candidate 1 input | Digital 2 | Input |
-| Arduino (board unspecified) | Candidate 2 input | Digital 3 | Input |
-| Arduino (board unspecified) | Candidate 3 input | Digital 4 | Input |
-| Arduino (board unspecified) | Candidate 4 input | Digital 5 | Input |
-| Arduino (board unspecified) | Buzzer | Digital 6 | Output |
-| Arduino (board unspecified) | Activation button | Digital 7 | Input with internal pull-up |
-| Arduino (board unspecified) | Reset-selector input | Digital 8 | Input with internal pull-up |
-| Arduino (board unspecified) | Reset status LED | Digital 9 | Output |
-| Arduino (board unspecified) | 20x4 LCD I2C bus | Board default | Address 0x27. SDA and SCL are not explicitly assigned in the sketch. |
+| Arduino Uno (photographed prototype) | Candidate 1 input | Digital 2 | Input |
+| Arduino Uno (photographed prototype) | Candidate 2 input | Digital 3 | Input |
+| Arduino Uno (photographed prototype) | Candidate 3 input | Digital 4 | Input |
+| Arduino Uno (photographed prototype) | Candidate 4 input | Digital 5 | Input |
+| Arduino Uno (photographed prototype) | Buzzer | Digital 6 | Output |
+| Arduino Uno (photographed prototype) | Activation button | Digital 7 | Input with internal pull-up |
+| Arduino Uno (photographed prototype) | Reset-selector input | Digital 8 | Input with internal pull-up |
+| Arduino Uno (photographed prototype) | Reset status LED | Digital 9 | Output |
+| Arduino Uno (photographed prototype) | 20x4 LCD I2C bus | Board default | Address 0x27. SDA and SCL are not explicitly assigned in the sketch. |
 
 ## Setup and verification
 
@@ -46,3 +57,15 @@ flowchart TD
 ## Source files
 
 - [source/firmware/ev_voting_system/ev_voting_system.ino](source/firmware/ev_voting_system/ev_voting_system.ino)
+
+## Release notes
+
+- The photo establishes the Arduino Uno and four touch-input modules. The sketch remains an educational tallying demonstrator.
+
+## Project images
+
+![Arduino Uno bench prototype with four touch inputs, selector switch, and the LCD tally display.](assets/media/tallying-bench-prototype.webp)
+*Arduino Uno bench prototype with four touch inputs, selector switch, and the LCD tally display.*
+
+![Bench voting demonstrator with four inputs and the LCD count display.](assets/voting-demo.webp)
+*Bench voting demonstrator with four inputs and the LCD count display.*
