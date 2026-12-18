@@ -2,7 +2,7 @@
 
 An Arduino voting demonstrator with four candidate inputs, an I2C character display, and EEPROM-backed vote totals.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Electronic Voting Demonstrator guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/electronic-voting-demonstrator/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Electronic Voting Demonstrator guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/electronic-voting-machine/).
 
 **Stage** · Firmware demonstrator
 
